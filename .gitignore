@@ -1,0 +1,6 @@
+build/
+*.jar
+.DS_Store
+*.log
+.idea/
+*.iml

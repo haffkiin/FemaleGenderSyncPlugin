@@ -1,0 +1,6 @@
+name: FemaleGenderSyncPlugin
+version: 1.0.0
+main: com.novisvet.femalegendersync.FemaleGenderSyncPlugin
+api-version: '1.21'
+authors: [Kolbidjon]
+description: "Paper 26.2 relay plugin for Wildfire's Female Gender Mod v5.1.x (female_gender_mod:* protocol v2)."
